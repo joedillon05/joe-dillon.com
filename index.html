@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joe Dillon</title>
+<meta name="claude:search" content="A personal portfolio and interactive resume website with a full-screen graduation video header, an editorial black and white layout with serif headlines, and photo-led chapters for work, leadership, golf and life. Visitors scroll through experience, projects and a photo gallery. Resembles a magazine profile or personal site.">
+<meta name="description" content="Joe Dillon. Data, software, and the business between them. University of Michigan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to content</a>
+
+<header class="nav" id="nav">
+  <a class="mono" href="#top" aria-label="Joe Dillon, back to top">JD</a>
+  <nav aria-label="Sections">
+    <a href="#story">Story</a>
+    <a href="#work">Work</a>
+    <a href="#service">Leadership</a>
+    <a href="#golf">Golf</a>
+    <a href="#projects">Projects</a>
+    <a href="#life">Life</a>
+    <a href="#contact" class="pill">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO: graduation speech -->
+<section class="hero" id="top">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="img/graduation-poster.jpg" aria-label="Graduation speech at Bloomfield Hills High School commencement">
+    <source src="media/graduation.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <p class="hero-kicker reveal-line"><span>University of Michigan · Ann Arbor</span></p>
+    <h1 class="hero-name"><span class="ln"><span>Joe</span></span> <span class="ln"><span><em>Dillon</em></span></span></h1>
+    <p class="hero-sub reveal-line"><span>Data, software, and the business between them.</span></p>
+  </div>
+  <div class="hero-foot">
+    <p class="hero-cap">Graduation speaker, Bloomfield Hills High School, 2024</p>
+    <button class="vid-btn" id="heroToggle" type="button" aria-pressed="false">Pause</button>
+  </div>
+  <a class="scroll-cue" href="#story" aria-label="Scroll to story"><span></span></a>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap">
+    <p class="label">The short version</p>
+    <p class="lede" id="lede">I grew up in Bloomfield Hills, just outside Detroit, and I'm based in Ann Arbor at the University of Michigan. I spent last summer building data tools for A&amp;R at Island Records in New York. Now I run Virgo Digital, a studio that designs and builds apps and websites. Before any of that, I learned to take care of people on a golf course.</p>
+    <div class="figs">
+      <div class="fig reveal"><b data-count="50" data-pre="$" data-suf="K+">$50K+</b><span>raised for JDRF as a Youth Ambassador</span></div>
+      <div class="fig reveal"><b>2024</b><span>Michigan Student of the Year, MASC/MAHS</span></div>
+      <div class="fig reveal"><b data-count="10" data-suf="+">10+</b><span>search signal metrics built for Island Records A&amp;R</span></div>
+      <div class="fig reveal"><b data-count="75" data-pre="$" data-suf="M+">$75M+</b><span>in commercial real estate underwritten</span></div>
+    </div>
+  </div>
+
+  <div class="wrap timeline" id="timeline">
+    <div class="tl-line"><i id="tlFill"></i></div>
+    <ol>
+      <li class="reveal"><time>2019 to 2024</time><h3>JDRF Youth Ambassador</h3><p>Selected four years running to represent southeast Michigan and northern Ohio. Raised $50,000+ with team Joe's Lightning.</p></li>
+      <li class="reveal"><time>2022 to 2025</time><h3>Oakland Hills Country Club</h3><p>Honor caddie and caddie captain for 20 to 30+ recurring members, plus tournament operations for events with 1,000+ participants.</p></li>
+      <li class="reveal"><time>2024</time><h3>Bloomfield Hills High School</h3><p>Varsity golf captain, Michigan Student of the Year, and graduation speaker.</p></li>
+      <li class="reveal"><time>2024 to 2028</time><h3>University of Michigan</h3><p>School of Information. BS in Information, minor in Human-Centered AI.</p></li>
+      <li class="reveal"><time>Summer 2026</time><h3>Island Records, New York</h3><p>Data Analyst Intern on the A&amp;R and marketing side of Universal Music Group.</p></li>
+      <li class="reveal"><time>2026 to now</time><h3>Virgo Digital</h3><p>Founded a software studio in Ann Arbor. Apps and websites, from first sketch to launch.</p></li>
+    </ol>
+  </div>
+
+  <figure class="band-photo reveal">
+    <div class="parallax"><img src="img/commencement.jpg" alt="On stage at commencement in cap and gown" loading="lazy"></div>
+    <figcaption>Commencement, Bloomfield Hills High School, 2024</figcaption>
+  </figure>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="wrap head">
+    <p class="label">Experience</p>
+    <h2>Work</h2>
+  </div>
+
+  <!-- Virgo Digital -->
+  <article class="chapter virgo" id="virgo">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="ch-head">
+        <img class="virgo-mark reveal" src="img/virgo-avatar.png" alt="Virgo Digital logo" width="120" height="120">
+        <div>
+          <p class="when">Founder and Lead Developer · Ann Arbor · Sept 2026 to present</p>
+          <h3 class="ch-title reveal">Virgo Digital</h3>
+          <p class="ch-lede reveal">A software studio that designs and builds iOS apps, web apps, and websites for small businesses, nonprofits, and founders. Clients work directly with the person writing the code, from first sketch to launch.</p>
+        </div>
+      </div>
+
+      <blockquote class="pull reveal">Most software problems aren't technical. Someone's day has a slow, confusing, or manual step in it, and the product exists to remove that step.</blockquote>
+
+      <ol class="steps">
+        <li class="reveal"><b>Find the people</b><span>Start with whoever feels the problem.</span></li>
+        <li class="reveal"><b>Map the job</b><span>Fewest decisions from start to done.</span></li>
+        <li class="reveal"><b>Prototype</b><span>Clickable designs in front of users while they're still drawings.</span></li>
+        <li class="reveal"><b>Approve</b><span>Every screen signed off before code is written.</span></li>
+        <li class="reveal"><b>Build to grow</b><span>The data model is designed alongside the interface.</span></li>
+      </ol>
+
+      <h4 class="sub">Selected work</h4>
+      <div class="cards" id="virgoWork"></div>
+      <p class="fine">Full case studies on <a href="https://virgo-digital.com" target="_blank" rel="noopener">virgo-digital.com</a>.</p>
+    </div>
+    <img class="virgo-banner" src="img/virgo-banner.jpg" alt="Virgo Digital: apps and websites, from first sketch to launch" loading="lazy">
+  </article>
+
+  <!-- Island Records -->
+  <article class="chapter island" id="island">
+    <div class="wrap split">
+      <div>
+        <p class="when">Data Analyst Intern, A&amp;R and Marketing · New York · June to August 2026</p>
+        <h3 class="ch-title reveal">Island Records</h3>
+        <p class="org">Universal Music Group</p>
+        <p class="ch-lede reveal">A spike in attention can mean very different things. A song that blows up for a week can look the same as an artist building a real fanbase. I turned that gut check into numbers an A&amp;R person would actually ask for.</p>
+        <ul class="ticks">
+          <li class="reveal">Built a Python pipeline (pandas, PyTrends) that automated Google Trends research on artists: interest over time, related queries, regions, and search intent.</li>
+          <li class="reveal">Engineered 10+ signal metrics, from trend slope and volatility to regional concentration and search intent across 6 categories.</li>
+          <li class="reveal">Structured the output into 3 standard datasets so the team could rerun it on any list of names.</li>
+          <li class="reveal">Built weekly artist chart digests from Luminate and Chartmetric, and researched emerging artists for A&amp;R meetings.</li>
+        </ul>
+      </div>
+      <div class="record reveal">
+        <div class="vinyl" aria-hidden="true"><img src="img/island-logo.png" alt=""></div>
+        <div class="intent" aria-label="Search intent categories">
+          <p class="label">Six search intents</p>
+          <div class="bars" id="bars"></div>
+          <p class="fine">Illustration of the categories, not real data.</p>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="takeaway reveal">The code was the easy part. The real work was figuring out which numbers someone making a signing decision would trust, and showing them in a way they could use in a five minute conversation.</p>
+    </div>
+  </article>
+
+  <!-- Finance -->
+  <article class="chapter finance">
+    <div class="wrap">
+      <p class="label">Finance</p>
+      <div class="rows">
+        <div class="row reveal">
+          <div><h3>A.F. Jonna Development</h3><p class="when">Underwriting Intern · Bloomfield Hills · 2024</p></div>
+          <div class="num"><b>$75M+</b><span>deal value across 10+ commercial assets</span></div>
+          <p>Analyzed cap rates, NOI cash flows, and sensitivity cases across retail, multifamily, and office. Built 5 DCF and comps models and wrote memos for senior review.</p>
+        </div>
+        <div class="row reveal">
+          <div><h3>New Wave Capital</h3><p class="when">Desk Director · University of Michigan · Oct 2025 to present</p></div>
+          <div class="num"><b>Top 2</b><span>of 12 desks</span></div>
+          <p>Lead a desk and coach analysts on DCF models and stock pitches. A team I oversaw made the finals of a Ross stock pitch competition.</p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Client service -->
+  <article class="chapter service-jobs">
+    <div class="wrap">
+      <p class="label">Client service</p>
+      <h3 class="ch-title small reveal">Read the person in front of you, and take care of them.</h3>
+      <div class="jobs" id="jobs"></div>
+    </div>
+  </article>
+</section>
+
+<!-- LEADERSHIP & SERVICE -->
+<section class="service" id="service">
+  <div class="wrap head">
+    <p class="label">Leadership and service</p>
+    <h2>Recognition</h2>
+  </div>
+
+  <div class="wrap feature">
+    <figure class="ph tall reveal"><img src="img/student-of-the-year.jpg" alt="Accepting the Student of the Year award on stage" loading="lazy"><figcaption>Student of the Year, 2024</figcaption></figure>
+    <div class="feature-text">
+      <p class="when">MASC/MAHS Student Leadership State Conference · Grand Rapids · 2024</p>
+      <h3 class="ch-title reveal">Michigan Student of the Year</h3>
+      <p class="reveal">Nominated by my student leadership classmates at Bloomfield Hills High School. I served on student leadership from sophomore year on, including as tech advisor on the executive board, a role that grew out of teaching myself photography, video, and editing.</p>
+      <blockquote class="quote reveal">“I was super surprised and very happy and humbled to have won that award.”</blockquote>
+      <p class="src reveal"><a href="https://candgnews.com/news/bhhs-senior-named-state-student-of-the-year-5262" target="_blank" rel="noopener">Read the story in the Birmingham-Bloomfield Eagle</a></p>
+    </div>
+  </div>
+
+  <div class="wrap feature flip">
+    <figure class="ph tall reveal"><img src="img/jdrf-walk.jpg" alt="With team members at a JDRF event" loading="lazy"><figcaption>JDRF event</figcaption></figure>
+    <div class="feature-text">
+      <p class="when">JDRF Michigan and Northern Ohio · 2019 to 2024</p>
+      <h3 class="ch-title reveal">JDRF Youth Ambassador</h3>
+      <p class="reveal">Selected four years in a row to represent southeast Michigan and northern Ohio. With team Joe's Lightning I raised more than $50,000 for the Detroit One Walk, and the team was selected for the 2023 NYC Marathon.</p>
+      <p class="reveal">I also started Lucky Buckets, a three on three basketball tournament with every dollar going to JDRF, mentored newly diagnosed kids, and spoke at walks, charity golf outings, and family events.</p>
+    </div>
+  </div>
+
+  <div class="wrap feature">
+    <figure class="ph wide reveal"><img src="img/graduation-stage.jpg" alt="Speaking at the podium at graduation" loading="lazy"><figcaption>Graduation, 2024</figcaption></figure>
+    <div class="feature-text">
+      <p class="when">Bloomfield Hills High School · 2024</p>
+      <h3 class="ch-title reveal">Graduation speaker</h3>
+      <p class="reveal">Summa Cum Laude speaker at commencement. That speech is the video at the top of this page.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GOLF -->
+<section class="golf" id="golf">
+  <div class="golf-hero">
+    <div class="parallax"><img src="img/oakland-hills-sunset.jpg" alt="Sunset over the course at Oakland Hills Country Club" loading="lazy"></div>
+    <div class="golf-title">
+      <p class="label light">On the course</p>
+      <h2>Golf</h2>
+      <p class="cap">Sunset at Oakland Hills Country Club</p>
+    </div>
+  </div>
+  <div class="wrap golf-body">
+    <div class="golf-facts">
+      <div class="reveal"><b>Captain</b><span>Bloomfield Hills varsity golf</span></div>
+      <div class="reveal"><b>Honor caddie</b><span>and caddie captain, Oakland Hills, 2022 to 2025</span></div>
+      <div class="reveal"><b>Greenskeeper</b><span>Franklin Hills, 400+ acres, Summer 2025</span></div>
+      <div class="reveal"><b>Club golf</b><span>University of Michigan, Big Ten and Midwest events</span></div>
+    </div>
+    <div class="wall" id="golfWall">
+      <figure class="ph vid wide">
+        <video src="media/scotland.mp4" poster="img/scotland-poster.jpg" muted loop playsinline preload="none" data-lazyplay aria-label="Golf in Scotland"></video>
+        <figcaption>Scotland</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <p class="label">Independent and academic</p>
+    <h2>Projects</h2>
+    <div class="proj" id="proj"></div>
+  </div>
+</section>
+
+<!-- EDUCATION + SKILLS -->
+<section class="edu" id="education">
+  <div class="wrap split">
+    <div>
+      <p class="label">Education</p>
+      <h3 class="ch-title reveal">University of Michigan</h3>
+      <p class="when">School of Information · 2024 to 2028</p>
+      <p>BS in Information, Information Analysis. Minor in Human-Centered AI. Coursework in Python, SQL, data analytics, machine learning, statistics, networks and markets, and applied ML.</p>
+      <p class="fine">Pi Sigma Epsilon · New Wave Capital · Michigan Club Golf</p>
+    </div>
+    <div>
+      <p class="label">Skills</p>
+      <div class="chips" role="group" aria-label="Filter skills" id="chipBar"></div>
+      <div class="skills" id="skills"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIFE -->
+<section class="life" id="life">
+  <div class="wrap head-row">
+    <div>
+      <p class="label">Off the clock</p>
+      <h2>Life</h2>
+      <p class="muted">Golf, 70s and 80s vinyl, grilling, sneakers, and Michigan football.</p>
+    </div>
+    <div class="arrows">
+      <button type="button" id="lifePrev" aria-label="Previous photo">←</button>
+      <button type="button" id="lifeNext" aria-label="Next photo">→</button>
+    </div>
+  </div>
+  <div class="reel" id="lifeReel" tabindex="0" aria-label="Photo gallery"></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="label light">Contact</p>
+    <h2>Let's talk.</h2>
+    <p class="muted">Open to Summer 2027 roles in Washington, DC, in data and analytics, product and software, or media and entertainment. Email is fastest.</p>
+    <div class="mail">
+      <span id="email">jpdillon@umich.edu</span>
+      <button type="button" id="copyEmail">Copy</button>
+    </div>
+    <p class="links">
+      <a href="https://www.linkedin.com/in/joseph-dillon1/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/joedillon05" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://virgo-digital.com" target="_blank" rel="noopener">Virgo Digital</a>
+    </p>
+  </div>
+  <footer class="wrap foot"><span>Joe Dillon</span><span>Ann Arbor, Michigan</span></footer>
+</section>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" hidden>
+  <button type="button" class="lb-x" id="lbClose" aria-label="Close">Close</button>
+  <button type="button" class="lb-nav prev" id="lbPrev" aria-label="Previous">←</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button type="button" class="lb-nav next" id="lbNext" aria-label="Next">→</button>
+</div>
+
+<script src="photos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
